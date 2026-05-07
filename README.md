@@ -1,0 +1,1 @@
+# prac7_terraform_script
